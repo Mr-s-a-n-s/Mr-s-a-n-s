@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="243" viewBox="0 0 400 81" role="img">
+<title>Tech stack</title><desc>C# · Unity · .NET · BepInEx · Git</desc>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#090c25"/><stop offset="1" stop-color="#2b115b"/></linearGradient>
+<radialGradient id="bloom"><stop stop-color="#5f55fa" stop-opacity=".83"/><stop offset="1" stop-color="#5f55fa" stop-opacity="0"/></radialGradient>
+<linearGradient id="shade"><stop stop-color="#090c27" stop-opacity="0"/><stop offset=".19" stop-color="#090c27" stop-opacity=".88"/><stop offset=".61" stop-color="#090c27" stop-opacity=".81"/><stop offset="1" stop-color="#090c27" stop-opacity=".13"/></linearGradient>
+<clipPath id="frame"><rect width="400" height="81" rx="4"/></clipPath>
+<path id="spark" d="M0 -3H1V0H4V1H1V4H0V1H-3V0H0Z"/>
+<path id="star" d="M4 0h2v2h1v1h3v2H9v1H8v2h1v2H7V9H6V8H4v1H3v1H1V8h1V6H1V5H0V3h3V2h1Z"/>
+<path id="fork" d="M0 0h4v4H3v1h4V4H6V0h4v4H9v2H8v1H6v1h1v3H3V8h1V7H2V6H1V4H0Z"/>
+<style>
+text{font-family:Consolas,'Liberation Mono',monospace;font-weight:700}
+.ui{font-family:'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif}
+.float{animation:float 2.3s ease-in-out infinite alternate}
+.pulse{animation:glint 2s ease-in-out infinite alternate}
+.ash{opacity:0;animation:ash 5s linear infinite}
+.go{animation:go 2s steps(3,end) infinite alternate}
+@keyframes float{to{transform:translateY(-2.6px)}}
+@keyframes glint{from{opacity:.23}to{opacity:1}}
+@keyframes ash{0%{opacity:0}35%{opacity:1}100%{opacity:0;transform:translate(6px,-26px)}}
+@keyframes go{to{transform:translate(2px,-2px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<g clip-path="url(#frame)">
+<rect width="400" height="81" fill="url(#sky)"/>
+<ellipse cx="178" cy="70" rx="230" ry="64" opacity="0.46" fill="url(#bloom)"/>
+<path fill="#9089fc" d="M99 10h1v1h-1ZM378 39h1v1h-1ZM133 47h1v1h-1ZM58 53h1v1h-1ZM86 15h1v1h-1ZM56 33h1v1h-1ZM123 18h1v1h-1ZM365 29h1v1h-1ZM300 52h1v1h-1ZM240 39h1v1h-1ZM226 14h1v1h-1ZM319 32h1v1h-1ZM209 44h1v1h-1ZM10 12h1v1h-1ZM315 22h1v1h-1Z" class="pulse" style="animation-delay:-0.0s"/>
+<path fill="#ffbccc" d="M167 31h1v1h-1ZM250 55h1v1h-1ZM89 40h1v1h-1ZM309 21h1v1h-1ZM380 22h1v1h-1ZM319 40h1v1h-1ZM213 30h1v1h-1ZM273 44h1v1h-1ZM283 35h1v1h-1ZM382 43h1v1h-1ZM19 57h1v1h-1ZM125 50h1v1h-1ZM263 56h1v1h-1ZM301 54h1v1h-1ZM392 22h1v1h-1Z" class="pulse" style="animation-delay:-0.73s"/>
+<path fill="#96e9ff" d="M356 43h1v1h-1ZM349 45h1v1h-1ZM171 58h1v1h-1ZM221 50h1v1h-1ZM125 20h1v1h-1ZM107 2h1v1h-1ZM116 50h1v1h-1ZM335 12h1v1h-1ZM218 39h1v1h-1ZM140 15h1v1h-1ZM339 18h1v1h-1ZM284 24h1v1h-1ZM258 50h1v1h-1ZM274 8h1v1h-1ZM140 32h1v1h-1Z" class="pulse" style="animation-delay:-1.46s"/>
+<path fill="#fff6cc" d="M345 37h1v1h-1ZM237 29h1v1h-1ZM266 34h1v1h-1ZM278 40h1v1h-1ZM398 38h1v1h-1ZM188 2h1v1h-1ZM97 3h1v1h-1ZM147 45h1v1h-1ZM206 28h1v1h-1ZM269 10h1v1h-1ZM202 55h1v1h-1ZM205 16h1v1h-1ZM142 41h1v1h-1ZM10 32h1v1h-1ZM79 28h1v1h-1Z" class="pulse" style="animation-delay:-2.19s"/>
+<path fill="#a0a0ff" d="M4 46h1v1h-1ZM102 46h1v1h-1ZM298 29h1v1h-1ZM241 43h1v1h-1ZM292 51h1v1h-1ZM103 14h1v1h-1ZM355 11h1v1h-1ZM307 28h1v1h-1ZM340 38h1v1h-1ZM72 48h1v1h-1ZM132 3h1v1h-1ZM151 6h1v1h-1ZM338 15h1v1h-1ZM302 53h1v1h-1ZM122 41h1v1h-1Z" class="pulse" style="animation-delay:-2.92s"/>
+<use href="#spark" fill="#ffe4ed" transform="translate(224 3) scale(.6)" class="pulse" style="animation-delay:-0.0s"/>
+<use href="#spark" fill="#ffe4ed" transform="translate(215 28) scale(.6)" class="pulse" style="animation-delay:-0.46s"/>
+<use href="#spark" fill="#ffe4ed" transform="translate(229 58) scale(.6)" class="pulse" style="animation-delay:-0.92s"/>
+<use href="#spark" fill="#ffe4ed" transform="translate(233 57) scale(.6)" class="pulse" style="animation-delay:-1.3800000000000001s"/>
+<g stroke="#987fff" stroke-width=".38" opacity=".44">
+<path d="M-100 53L-280.0 83"/>
+<path d="M-76 53L-241.6 83"/>
+<path d="M-52 53L-203.2 83"/>
+<path d="M-28 53L-164.79999999999998 83"/>
+<path d="M-4 53L-126.39999999999999 83"/>
+<path d="M20 53L-88.0 83"/>
+<path d="M44 53L-49.599999999999994 83"/>
+<path d="M68 53L-11.200000000000003 83"/>
+<path d="M92 53L27.200000000000003 83"/>
+<path d="M116 53L65.6 83"/>
+<path d="M140 53L104.0 83"/>
+<path d="M164 53L142.4 83"/>
+<path d="M188 53L180.8 83"/>
+<path d="M212 53L219.2 83"/>
+<path d="M236 53L257.6 83"/>
+<path d="M260 53L296.0 83"/>
+<path d="M284 53L334.4 83"/>
+<path d="M308 53L372.8 83"/>
+<path d="M332 53L411.2 83"/>
+<path d="M356 53L449.6 83"/>
+<path d="M380 53L488.0 83"/>
+<path d="M404 53L526.4 83"/>
+<path d="M428 53L564.8 83"/>
+<path d="M452 53L603.2 83"/>
+<path d="M476 53L641.6 83"/>
+<path d="M500 53L680.0 83"/>
+<path d="M0 53h400"/>
+<path d="M0 55h400"/>
+<path d="M0 58h400"/>
+<path d="M0 62h400"/>
+<path d="M0 67h400"/>
+<path d="M0 74h400"/>
+</g>
+<text x="19" y="15" text-anchor="start" font-size="8.3" fill="#a29fff" letter-spacing="1.25">TECH STACK</text>
+<text x="381" y="15" text-anchor="end" font-size="7.4" fill="#b2d8ff" >C#  100%  /  ORIGINAL REPOS</text>
+<g transform="translate(48 52) scale(1)" >
+<path fill="#7324bb" d="M-23 0l8 -4h30l8 4v2l-8 4h-30l-8 -4Z" />
+<path fill="#d590ff" d="M-23 0l8 -4h30l8 4-8 4h-30Z" />
+<path fill="#191338" d="M-20 0l6 -3h28l6 3-6 3h-28Z" />
+<ellipse cy="-4" rx="15" ry="5" fill="#d590ff" opacity=".32" class="pulse"/>
+<text x="0" y="19" text-anchor="middle" font-size="9.3" fill="#f3f5ff" stroke="#140d3b" stroke-width="2" paint-order="stroke">C#</text>
+<g class="float" style="animation-delay:-0.0s">
+<g transform="translate(0 -16) scale(1)" >
+<circle r="15" fill="#d590ff" opacity=".10" class="pulse"/>
+<path fill="#7324bb" d="M0 -13L12 -6V7L0 14-12 7V-6Z" />
+<path fill="#d590ff" d="M0 -13L12 -6L0 1-12 7V-6Z" />
+<path fill="#57208e" d="M0 -8L7 -4V4L0 8-7 4V-4Z" />
+<text x="0.5" y="4" text-anchor="middle" font-size="12.5" fill="#fff" >C#</text>
+<use href="#spark" x="16" y="-7" fill="#d590ff" class="pulse" style="animation-delay:-0.0s"/>
+</g></g></g>
+<g transform="translate(124 52) scale(1)" >
+<path fill="#1c6fc6" d="M-23 0l8 -4h30l8 4v2l-8 4h-30l-8 -4Z" />
+<path fill="#72e9ff" d="M-23 0l8 -4h30l8 4-8 4h-30Z" />
+<path fill="#191338" d="M-20 0l6 -3h28l6 3-6 3h-28Z" />
+<ellipse cy="-4" rx="15" ry="5" fill="#72e9ff" opacity=".32" class="pulse"/>
+<text x="0" y="19" text-anchor="middle" font-size="9.3" fill="#f3f5ff" stroke="#140d3b" stroke-width="2" paint-order="stroke">Unity</text>
+<g class="float" style="animation-delay:-1.3s">
+<g transform="translate(0 -16) scale(1)" >
+<circle r="15" fill="#72e9ff" opacity=".10" class="pulse"/>
+<g transform="rotate(0)">
+<path fill="#fbfdff" d="M.6 -13.5L11.4 -7.2L7.8 -5.1L3.5 -7.5V-2L8.3 .8V-4L11.9 -6.1V6.2L.6 -.35Z" />
+</g>
+<g transform="rotate(120)">
+<path fill="#42aff1" d="M.6 -13.5L11.4 -7.2L7.8 -5.1L3.5 -7.5V-2L8.3 .8V-4L11.9 -6.1V6.2L.6 -.35Z" />
+</g>
+<g transform="rotate(240)">
+<path fill="#87e7ff" d="M.6 -13.5L11.4 -7.2L7.8 -5.1L3.5 -7.5V-2L8.3 .8V-4L11.9 -6.1V6.2L.6 -.35Z" />
+</g>
+<use href="#spark" x="16" y="-7" fill="#72e9ff" class="pulse" style="animation-delay:-0.9s"/>
+</g></g></g>
+<g transform="translate(200 52) scale(1)" >
+<path fill="#5535c1" d="M-23 0l8 -4h30l8 4v2l-8 4h-30l-8 -4Z" />
+<path fill="#9e9aff" d="M-23 0l8 -4h30l8 4-8 4h-30Z" />
+<path fill="#191338" d="M-20 0l6 -3h28l6 3-6 3h-28Z" />
+<ellipse cy="-4" rx="15" ry="5" fill="#9e9aff" opacity=".32" class="pulse"/>
+<text x="0" y="19" text-anchor="middle" font-size="9.3" fill="#f3f5ff" stroke="#140d3b" stroke-width="2" paint-order="stroke">.NET</text>
+<g class="float" style="animation-delay:-2.6s">
+<g transform="translate(0 -16) scale(1)" >
+<circle r="15" fill="#9e9aff" opacity=".10" class="pulse"/>
+<rect x="-12" y="-12" width="24" height="24" fill="#5535c1" rx="4"/>
+<path fill="#9e9aff" d="M-11 -8h2v-2H8v-1H-9v1h-2Z" />
+<text x="-0.5" y="3.3" text-anchor="middle" font-size="8.6" fill="#fff" class="ui">.NET</text>
+<use href="#spark" x="16" y="-7" fill="#9e9aff" class="pulse" style="animation-delay:-1.8s"/>
+</g></g></g>
+<g transform="translate(276 52) scale(1)" >
+<path fill="#ba5918" d="M-23 0l8 -4h30l8 4v2l-8 4h-30l-8 -4Z" />
+<path fill="#ffd06a" d="M-23 0l8 -4h30l8 4-8 4h-30Z" />
+<path fill="#191338" d="M-20 0l6 -3h28l6 3-6 3h-28Z" />
+<ellipse cy="-4" rx="15" ry="5" fill="#ffd06a" opacity=".32" class="pulse"/>
+<text x="0" y="19" text-anchor="middle" font-size="9.3" fill="#f3f5ff" stroke="#140d3b" stroke-width="2" paint-order="stroke">BepInEx</text>
+<g class="float" style="animation-delay:-3.9s">
+<g transform="translate(0 -16) scale(1)" >
+<circle r="15" fill="#ffd06a" opacity=".10" class="pulse"/>
+<path fill="#ba5918" d="M-6 -12h4v5h4v-5h4v5h3v6H7v4H3v3H1v5h-4V6H-5V3H-8v-5H-9V-7h3Z" />
+<path fill="#ffd06a" d="M-6 -12h3v5h5v-5h3v5h3v4H-9V-7h3ZM-7 -2H6V1H3V3h-7V1H-7Z" />
+<path fill="#fff" d="M-6 -7H6v1H-6Z" />
+<use href="#spark" x="16" y="-7" fill="#ffd06a" class="pulse" style="animation-delay:-2.7s"/>
+</g></g></g>
+<g transform="translate(352 52) scale(1)" >
+<path fill="#cf3a49" d="M-23 0l8 -4h30l8 4v2l-8 4h-30l-8 -4Z" />
+<path fill="#ff888f" d="M-23 0l8 -4h30l8 4-8 4h-30Z" />
+<path fill="#191338" d="M-20 0l6 -3h28l6 3-6 3h-28Z" />
+<ellipse cy="-4" rx="15" ry="5" fill="#ff888f" opacity=".32" class="pulse"/>
+<text x="0" y="19" text-anchor="middle" font-size="9.3" fill="#f3f5ff" stroke="#140d3b" stroke-width="2" paint-order="stroke">Git</text>
+<g class="float" style="animation-delay:-5.2s">
+<g transform="translate(0 -16) scale(1)" >
+<circle r="15" fill="#ff888f" opacity=".10" class="pulse"/>
+<path fill="#fa5860" d="M0 -13l13 13-13 13-13 -13Z" />
+<path d="M-6 -8L5 3M-2 -4V6" fill="none" stroke="white" stroke-width="2"/>
+<circle cx="-2" cy="-4" r="2.25" fill="#fff"/>
+<circle cx="-2" cy="6" r="2.25" fill="#fff"/>
+<circle cx="5" cy="3" r="2.25" fill="#fff"/>
+<use href="#spark" x="16" y="-7" fill="#ff888f" class="pulse" style="animation-delay:-3.6s"/>
+</g></g></g>
+</g></svg>
