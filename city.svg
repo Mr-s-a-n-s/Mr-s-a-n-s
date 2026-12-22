@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="498" viewBox="0 0 400 166" role="img">
-<title>Contribution City</title><desc>13 contributions over 365 days. Each raised tower represents an active day, through 2026-12-22.</desc>
+<title>Contribution City</title><desc>16 contributions over 365 days. Each raised tower represents an active day, through 2026-12-22.</desc>
 <defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#070825"/><stop offset="1" stop-color="#7c2aa8"/></linearGradient>
 <radialGradient id="bloom"><stop stop-color="#02beef" stop-opacity=".83"/><stop offset="1" stop-color="#02beef" stop-opacity="0"/></radialGradient>
@@ -91,7 +91,7 @@ text{font-family:Consolas,'Liberation Mono',monospace;font-weight:700}
 <rect y="71" width="400" height="95" fill="#090e2b"/><rect y="53" width="400" height="28" fill="url(#fade)"/>
 <rect x="0" y="0" width="190" height="48" fill="url(#shade)" opacity=".55"/>
 <text x="17" y="20" text-anchor="start" font-size="11" fill="#f7f1ff" letter-spacing=".6" stroke="#0a0c2a" stroke-width="1.4" paint-order="stroke">CONTRIBUTION CITY</text>
-<text x="17" y="33" text-anchor="start" font-size="7.6" fill="#73f8f6" stroke="#090923" stroke-width="1" paint-order="stroke">13 contributions  /  365 days</text>
+<text x="17" y="33" text-anchor="start" font-size="7.6" fill="#73f8f6" stroke="#090923" stroke-width="1" paint-order="stroke">16 contributions  /  365 days</text>
 <path d="M18 108L366 117L385 86L385 89L367 120L18 111Z" fill="#57349a"/>
 <path d="M18 109L366 118L384 87" stroke="#cb69e9" fill="none" stroke-width=".56"/>
 <g transform="translate(31.2 85.6) scale(1)" >
@@ -1589,6 +1589,25 @@ text{font-family:Consolas,'Liberation Mono',monospace;font-weight:700}
 <g class="sparkle">
 <ellipse cx="2" cy="-24" rx="8" ry="6" opacity="0.78" fill="url(#bloom)"/>
 <use href="#spark" x="2" y="-29" fill="#fff6ae"/>
+</g>
+</g>
+<g transform="translate(372.63 94.18) scale(1)" >
+<path fill="#e94d9b" d="M-2.2 4l6.15 .16v-31l-6.15 -.16Z" />
+<path fill="#972092" d="M6.15 .16l-2.2 4v-31l2.2 -4Z" />
+<path fill="#fff2fc" d="M-1 1h1.3v0.95h-1.3ZM1.4 1h1.3v0.95h-1.3Z" />
+<path fill="#fff2fc" d="M-1 -2h1.3v0.95h-1.3ZM1.4 -2h1.3v0.95h-1.3Z" />
+<path fill="#fff2fc" d="M-1 -5h1.3v0.95h-1.3ZM1.4 -5h1.3v0.95h-1.3Z" />
+<path fill="#fff2fc" d="M-1 -8h1.3v0.95h-1.3ZM1.4 -8h1.3v0.95h-1.3Z" />
+<path fill="#fff2fc" d="M-1 -11h1.3v0.95h-1.3ZM1.4 -11h1.3v0.95h-1.3Z" />
+<path fill="#fff2fc" d="M-1 -14h1.3v0.95h-1.3ZM1.4 -14h1.3v0.95h-1.3Z" />
+<path fill="#fff2fc" d="M-1 -17h1.3v0.95h-1.3ZM1.4 -17h1.3v0.95h-1.3Z" />
+<path fill="#fff2fc" d="M-1 -20h1.3v0.95h-1.3ZM1.4 -20h1.3v0.95h-1.3Z" />
+<path fill="#fff2fc" d="M-1 -23h1.3v0.95h-1.3ZM1.4 -23h1.3v0.95h-1.3Z" />
+<path fill="#fff2fc" d="M-1 -26h1.3v0.95h-1.3ZM1.4 -26h1.3v0.95h-1.3Z" />
+<path fill="#fff2fc" d="M0 -31l6.15 .16-2.2 4-6.15 -.16Z" />
+<g class="sparkle">
+<ellipse cx="2" cy="-29" rx="8" ry="6" opacity="0.78" fill="url(#bloom)"/>
+<use href="#spark" x="2" y="-34" fill="#fff6ae"/>
 </g>
 </g>
 <g transform="translate(120.72 92.21) scale(1)" >
