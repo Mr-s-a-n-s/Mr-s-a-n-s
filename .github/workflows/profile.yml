@@ -1,0 +1,41 @@
+name: Refresh profile art
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile.yml'
+      - '*.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-art
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'Mr-s-a-n-s/Mr-s-a-n-s' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read public stats
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B data.py data.json
+      - name: Render all five scenes
+        run: |
+          python3 -B banner.py
+          python3 -B scenes.py
+      - name: Save refreshed images
+        run: |
+          git add -- data.json banner.svg duckov.svg sulfur.svg stack.svg city.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile scenes"
+          git push origin HEAD:main
