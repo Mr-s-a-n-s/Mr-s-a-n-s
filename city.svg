@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="498" viewBox="0 0 400 166" role="img">
-<title>Contribution City</title><desc>16 contributions over 365 days. Each raised tower represents an active day, through 2026-12-22.</desc>
+<title>Contribution City</title><desc>16 contributions over 365 days. Each raised tower represents an active day, through 2026-12-23.</desc>
 <defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#070825"/><stop offset="1" stop-color="#7c2aa8"/></linearGradient>
 <radialGradient id="bloom"><stop stop-color="#02beef" stop-opacity=".83"/><stop offset="1" stop-color="#02beef" stop-opacity="0"/></radialGradient>
@@ -94,10 +94,6 @@ text{font-family:Consolas,'Liberation Mono',monospace;font-weight:700}
 <text x="17" y="33" text-anchor="start" font-size="7.6" fill="#73f8f6" stroke="#090923" stroke-width="1" paint-order="stroke">16 contributions  /  365 days</text>
 <path d="M18 108L366 117L385 86L385 89L367 120L18 111Z" fill="#57349a"/>
 <path d="M18 109L366 118L384 87" stroke="#cb69e9" fill="none" stroke-width=".56"/>
-<g transform="translate(31.2 85.6) scale(1)" >
-<path fill="#171340" d="M-2.2 4l6.15 .16v1.6l-6.15 -.16Z" />
-<path fill="#3b357a" d="M0 -0l6.15 .16-2.2 4-6.15 -.16Z" />
-</g>
 <g transform="translate(28.8 89.9) scale(1)" >
 <path fill="#171340" d="M-2.2 4l6.15 .16v1.6l-6.15 -.16Z" />
 <path fill="#363777" d="M0 -0l6.15 .16-2.2 4-6.15 -.16Z" />
@@ -1553,6 +1549,10 @@ text{font-family:Consolas,'Liberation Mono',monospace;font-weight:700}
 <g transform="translate(372.63 94.18) scale(1)" >
 <path fill="#171340" d="M-2.2 4l6.15 .16v1.6l-6.15 -.16Z" />
 <path fill="#3b357a" d="M0 -0l6.15 .16-2.2 4-6.15 -.16Z" />
+</g>
+<g transform="translate(370.23 98.48) scale(1)" >
+<path fill="#171340" d="M-2.2 4l6.15 .16v1.6l-6.15 -.16Z" />
+<path fill="#363777" d="M0 -0l6.15 .16-2.2 4-6.15 -.16Z" />
 </g>
 <g transform="translate(118.96 83.44) scale(1)" >
 <path fill="#e94d9b" d="M-2.2 4l6.15 .16v-35l-6.15 -.16Z" />
