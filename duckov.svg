@@ -282,7 +282,7 @@ text{font-family:Consolas,'Liberation Mono',monospace;font-weight:700}
 <text x="70" y="29" text-anchor="start" font-size="13.6" fill="#f3f5ff" class="ui">逃离鸭科夫 · 联机 Mod</text>
 <text x="70" y="45" text-anchor="start" font-size="7.3" fill="#56ffea" class="ui" style="font-weight:600">Duckov Co-op   /   Mr.sans × InitLoader</text>
 <use href="#star" fill="#ffda78" transform="translate(260 21) scale(.85)"/>
-<text x="272" y="29" text-anchor="start" font-size="10.7" fill="#f3f5ff" >1,146</text>
+<text x="272" y="29" text-anchor="start" font-size="10.7" fill="#f3f5ff" >1,147</text>
 <text x="272" y="42" text-anchor="start" font-size="6.7" fill="#cbc7ec" letter-spacing=".45">STARS</text>
 <use href="#fork" fill="#56ffea" transform="translate(324 21) scale(.85)"/>
 <text x="336" y="29" text-anchor="start" font-size="10.7" fill="#f3f5ff" >138</text>
